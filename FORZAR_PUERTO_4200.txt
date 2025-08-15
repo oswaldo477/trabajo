@@ -1,0 +1,14 @@
+// angular.json ya tiene la configuración por defecto para el puerto 4200.
+// Para forzar el puerto 4200 siempre, agrega el siguiente script en package.json:
+
+// En package.json, dentro de "scripts":
+// "start": "ng serve --port 4200"
+
+// Así puedes iniciar siempre en el puerto 4200 con:
+// npm start
+
+{
+  "scripts": {
+    "start": "ng serve --port 4200"
+  }
+}
